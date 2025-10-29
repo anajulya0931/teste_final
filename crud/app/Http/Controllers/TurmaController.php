@@ -41,10 +41,10 @@ class TurmaController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(string $id)
+    public function consultar(string $id)
     {
          $turma = Turma::find($id);
-        return view('turma.show', compact('turma'));
+        return response()->json($turma);
     }
 
     /**
